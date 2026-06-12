@@ -1,0 +1,1 @@
+export { mainDescription } from './main';
